@@ -1,41 +1,18 @@
 
-#include <DHT.h>
-
-#define DHTPIN 4
-#define DHTTYPE DHT11
-
-DHT dht(DHTPIN, DHTTYPE);
-
 void setup()
 {
-  Serial.begin(115200);
+    Serial.begin(115200);
 
-  dht.begin();
+    Serial.println("================================");
+    Serial.println("     LIVEWIRE SALEM");
+    Serial.println("     ESP32 IoT INTERNSHIP");
+    Serial.println("================================");
 
-  Serial.println("DHT11 Sensor Started");
+    Serial.println("ESP32 Initialized Successfully!");
 }
 
 void loop()
 {
-  float temperature = dht.readTemperature();
-  float humidity = dht.readHumidity();
-
-  if (isnan(temperature) || isnan(humidity))
-  {
-    Serial.println("Sensor reading failed!");
-    delay(2000);
-    return;
-  }
-
-  Serial.print("Temperature: ");
-  Serial.print(temperature);
-  Serial.println(" °C");
-
-  Serial.print("Humidity: ");
-  Serial.print(humidity);
-  Serial.println(" %");
-
-  Serial.println("--------------------");
-
-  delay(2000);
+    Serial.println("Kind...");
+    delay(1000);
 }
